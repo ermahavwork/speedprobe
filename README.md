@@ -1,5 +1,7 @@
 # speedprobe — замер скорости интернета со своего компьютера
 
+[![ci](https://github.com/ermahavwork/speedprobe/actions/workflows/ci.yml/badge.svg)](https://github.com/ermahavwork/speedprobe/actions/workflows/ci.yml)
+
 Скрипт принимает адрес тяжёлого файла (например, большой картинки), последовательно
 делает 10 запросов к нему, дожидается полного ответа на каждый, считает среднее время
 запроса и объём скачанных данных и печатает скорость в МБ/с.
